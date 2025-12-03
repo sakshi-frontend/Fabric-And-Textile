@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shree Textiles</title>
+    <link rel="stylesheet" href="./men.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+     <header>
+    <div class="logo">Shree <span>Textiles</span></div>
+    <nav>
+      <a href="./index.html">Home</a>
+      <a href="./export.html">Export</a>
+      <a href="./stocklots.html">Stock Lots</a>
+      <a href="./Women.html">Women</a>
+      <a href="./men.html">Men</a>
+      <a href="./kids.html">Kids</a>
+      <a href="./Contact.html">Contact</a>
+      
+    </nav>
+    <div class="menu-toggle" id="menuToggle">
+  <div></div>
+  <div></div>
+  <div></div>
+</div>
+
+  </header>
+
+ <!-- Hero Banner Section -->
+<section class="hero-banner">
+  <div class="hero-overlay">
+    <div class="hero-content">
+      <h1 class="hero-title">Empower Your Style</h1>
+      <p class="hero-subtitle">Discover the latest trends in men’s fashion</p>
+      <a href="#shop" class="cta-button">Shop Now</a>
+    </div>
+  </div>
+</section>
+
+<section class="lux-slider-section">
+  <h2 class="lux-title">Luxury Trending Styles</h2>
+
+  <div class="lux-slider-wrapper">
+
+    <!-- floating particles -->
+    <div class="float-particles" aria-hidden="true"></div>
+
+    <!-- nav -->
+    <button class="lux-btn prev" aria-label="Previous slide">&#10094;</button>
+
+    <!-- visible slider -->
+    <div class="lux-slider">
+      <div class="lux-track">
+        <!-- ORIGINAL SLIDES: keep these as your catalog -->
+        <div class="lux-card">
+          <div class="lux-img">
+            <img src="https://i.pinimg.com/1200x/d6/27/61/d627611cf6c5b7af985f3b1603d91a83.jpg" alt="">
+            <span class="shine"></span>
+          </div>
+          <div class="lux-meta">
+            <div class="lux-name"><span class="marquee">Cotton Prints • Elegant Summer Prints</span></div>
+            <div class="lux-price">₹1,499</div>
+          </div>
+        </div>
+
+        <div class="lux-card">
+          <div class="lux-img">
+            <img src="https://i.pinimg.com/1200x/90/53/af/9053af29daf0596122dbf8723f928b8b.jpg" alt="">
+            <span class="shine"></span>
+          </div>
+          <div class="lux-meta">
+            <div class="lux-name"><span class="marquee">Designer Rayon • Soft Fall Collection</span></div>
+            <div class="lux-price">₹1,899</div>
+          </div>
+        </div>
+
+        <div class="lux-card">
+          <div class="lux-img">
+            <img src="https://i.pinimg.com/1200x/59/d3/21/59d321301ac452a0429b83a01ed512f7.jpg" alt="">
+            <span class="shine"></span>
+          </div>
+          <div class="lux-meta">
+            <div class="lux-name"><span class="marquee">Premium Silk • Luxe Satin Drapes</span></div>
+            <div class="lux-price">₹3,999</div>
+          </div>
+        </div>
+
+        <div class="lux-card">
+          <div class="lux-img">
+            <img src="https://i.pinimg.com/736x/4d/88/a8/4d88a872c3180fdc81529564582859a8.jpg" alt="">
+            <span class="shine"></span>
+          </div>
+          <div class="lux-meta">
+            <div class="lux-name"><span class="marquee">Linen Summer • Cool & Breathable</span></div>
+            <div class="lux-price">₹2,199</div>
+          </div>
+        </div>
+
+        <!-- you can add more original slides here -->
+
+      </div>
+    </div>
+
+    <button class="lux-btn next" aria-label="Next slide">&#10095;</button>
+  </div>
+
+  <!-- dots -->
+  <div class="lux-dots" aria-hidden="false"></div>
+</section>
+
+<!-- GSAP -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+<div class="container">
+  <aside class="sidebar">
+    <div class="brand"><div class="logo"></div><h3>FabCurate</h3></div>
+
+    <h4>Categories</h4>
+    <div class="acc-item">
+      <div class="acc-head"><strong>Fabrics</strong><span>+</span></div>
+      <div class="acc-body">
+        <div class="cat" data-section="cotton">Cotton</div>
+        <div class="cat" data-section="silk">Silk</div>
+        <div class="cat" data-section="rayon">Rayon</div>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+
+    <!-- Cotton Section -->
+    <section class="section" id="cotton">
+      <div class="section-head"><h2>Cotton</h2><p>5 selected styles</p></div>
+      <div class="grid">
+        <div class="card">
+          <div class="img"><img src="https://i.pinimg.com/1200x/77/d3/d3/77d3d35f0ad8dcc63bccf0ddcaca034a.jpg" alt=""></div>
+          <div class="meta"><h4>Cotton Kurta</h4><div class="price">₹2799</div>
+            <button class="add-to-cart" data-product="Cotton Kurta"><a href="./Contact.html"> Contact </a></button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="img"><img src="https://i.pinimg.com/1200x/aa/64/59/aa6459cf17f1f17a661930310233aeb4.jpg" alt=""></div>
+          <div class="meta"><h4>Printed Cotton Cord Set </h4><div class="price">₹1999</div>
+            <button class="add-to-cart" data-product="Printed Cotton Dress"><a href="./Contact.html"> Contact </a></button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="img"><img src="https://i.pinimg.com/736x/39/ff/67/39ff67194aed172c79d7e258710ac70f.jpg" alt=""></div>
+          <div class="meta"><h4>Printed Cotton T-Shirt</h4><div class="price">₹999</div>
+            <button class="add-to-cart" data-product="Printed Cotton Dress"><a href="./Contact.html"> Contact </a></button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="img"><img src="https://i.pinimg.com/1200x/19/52/22/1952223615fe56e2ce196157d42558e4.jpg" alt=""></div>
+          <div class="meta"><h4>Printed Cotton westrn Kurta</h4><div class="price">₹1999</div>
+            <button class="add-to-cart" data-product="Printed Cotton Dress"><a href="./Contact.html"> Contact </a></button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="img"><img src="https://i.pinimg.com/1200x/7f/95/6f/7f956f373a6f8f1f2dc73c61f89baa57.jpg" alt=""></div>
+          <div class="meta"><h4>Printed Cotton formal </h4><div class="price">₹599</div>
+            <button class="add-to-cart" data-product="Printed Cotton Dress"><a href="./Contact.html"> Contact </a></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Silk Section -->
+    <section class="section" id="silk">
+      <div class="section-head"><h2>Silk</h2><p>3 selected styles</p></div>
+      <div class="grid">
+        <div class="card">
+          <div class="img"><img src="https://i.pinimg.com/736x/75/03/63/750363d734d476db17db23abbd05feb6.jpg" alt=""></div>
+          <div class="meta"><h4>Silk Traditional Kurta</h4><div class="price">₹2599</div>
+            <button class="add-to-cart" data-product="Silk Saree"><a href="./Contact.html"> Contact </a></button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="img"><img src="https://i.pinimg.com/1200x/83/f1/c9/83f1c945aad13c0edf1f51c4897ef09f.jpg" alt=""></div>
+          <div class="meta"><h4>Silk T-shrt</h4><div class="price">₹899</div>
+            <button class="add-to-cart" data-product="Silk Dress"><a href="./Contact.html"> Contact </a></button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="img"><img src="https://i.pinimg.com/1200x/a6/87/f0/a687f08b6dd89532afad7bcf24eeb8d0.jpg" alt=""></div>
+          <div class="meta"><h4>Silk formal</h4><div class="price">₹1899</div>
+            <button class="add-to-cart" data-product="Silk Dress"><a href="./Contact.html"> Contact </a></button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="img"><img src="https://i.pinimg.com/1200x/55/08/3e/55083ef37d71f6a9ddec5fae831ad5b3.jpg" alt=""></div>
+          <div class="meta"><h4>Silk westrn</h4><div class="price">₹1899</div>
+            <button class="add-to-cart" data-product="Silk Dress"><a href="./Contact.html"> Contact </a></button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="img"><img src="https://i.pinimg.com/736x/dd/85/83/dd8583fb3efad5a3568bcb513f703752.jpg" alt=""></div>
+          <div class="meta"><h4>Silk Cord Set</h4><div class="price">₹1899</div>
+            <button class="add-to-cart" data-product="Silk Dress"><a href="./Contact.html"> Contact </a></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rayon Section -->
+    <section class="section" id="rayon">
+      <div class="section-head"><h2>Rayon</h2><p>4 selected styles</p></div>
+      <div class="grid">
+        <div class="card">
+          <div class="img"><img src="https://i.pinimg.com/736x/c7/87/da/c787daca79858c029df5f025e87bb3f6.jpg" alt=""></div>
+          <div class="meta"><h4>Rayon Kurta</h4><div class="price">₹2699</div>
+            <button class="add-to-cart" data-product="Rayon Top"><a href="./Contact.html"> Contact </a></button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="img"><img src="https://i.pinimg.com/736x/6a/24/a9/6a24a9215c6ae3bb1e5734dce2c928ac.jpg" alt=""></div>
+          <div class="meta"><h4>Rayon formal</h4><div class="price">₹1999</div>
+            <button class="add-to-cart" data-product="Rayon Dress"><a href="./Contact.html"> Contact </a></button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="img"><img src="https://i.pinimg.com/736x/96/aa/84/96aa848c4c06df9184e2e41a92f90cac.jpg" alt=""></div>
+          <div class="meta"><h4>Rayon Cort Set </h4><div class="price">₹999</div>
+            <button class="add-to-cart" data-product="Rayon Dress"><a href="./Contact.html"> Contact </a></button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="img"><img src="https://i.pinimg.com/736x/75/c0/d1/75c0d1f89ab86b980ceff395b83b9174.jpg" alt=""></div>
+          <div class="meta"><h4>Rayon Traditional Kurta</h4><div class="price">₹1999</div>
+            <button class="add-to-cart" data-product="Rayon Dress"><a href="./Contact.html"> Contact </a></button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="img"><img src="https://i.pinimg.com/736x/16/4b/09/164b09f89a59a445a85abf01e8375876.jpg" alt=""></div>
+          <div class="meta"><h4>Rayon westrn Kurta</h4><div class="price">₹999</div>
+            <button class="add-to-cart" data-product="Rayon Dress"><a href="./Contact.html"> Contact </a></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<section class="testimonial-section">
+  <h2>What Our Customers Say</h2>
+  <div class="slider-container">
+    <div class="testimonial-slider" id="testimonialSlider">
+      <div class="testimonial-card">
+        <img src="https://i.pinimg.com/736x/3f/7c/7e/3f7c7e6023a20b21a997e786fc27a248.jpg" alt="Customer">
+        <div class="name">Sayali  Verma</div>
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p>Received my saree yesterday — the fabric feels super soft and colors are just like the pictures. Great quality, will order again soon!</p>
+      </div>
+      <div class="testimonial-card">
+        <img src="https://i.pinimg.com/736x/01/14/ac/0114ac8082112da2e1efc45c389a8e9a.jpg" alt="Customer">
+        <div class="name">Rahul Singh</div>
+        <div class="stars">⭐⭐⭐⭐</div>
+        <p>Good variety of cotton kurtas — comfortable and perfect for hot weather. Delivery was fast too. Thanks FabCurate!</p>
+      </div>
+      <div class="testimonial-card">
+        <img src="https://i.pinimg.com/1200x/d3/4c/6f/d34c6f654baa13a92f6381c528faf82a.jpg" alt="Customer">
+        <div class="name">Priyanka Sawant</div>
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p>Absolutely loved the silk dress I bought. The stitching and finish are top-notch. Worth every rupee 🌟</p>
+      </div>
+      <div class="testimonial-card">
+        <img src="https://i.pinimg.com/736x/ba/71/4d/ba714db9f14187e2c97de393bbf4961b.jpg" alt="Customer">
+        <div class="name">Vikram Patel</div>
+        <div class="stars">⭐⭐⭐⭐</div>
+        <p>Great service and fabric quality. My friend complimented me on the dress. Will definitely refer to others.</p>
+      </div>
+      <div class="testimonial-card">
+        <img src="https://i.pinimg.com/736x/82/79/4c/82794c72adfee638eedc0701c8e168c7.jpg" alt="Customer">
+        <div class="name">Meena Kapoor</div>
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p>Lovely collection and easy payment — overall a nice shopping experience. Keep it up!</p>
+      </div>
+      <div class="testimonial-card">
+        <img src="https://i.pinimg.com/736x/7a/e5/4c/7ae54cd93f3909858f19595247e5b1ce.jpg" alt="Customer">
+        <div class="name">Aabhi Singh</div>
+        <div class="stars">⭐⭐⭐⭐</div>
+        <p>Good variety of cotton kurtas — comfortable and perfect for hot weather. Delivery was fast too. Thanks FabCurate!</p>
+      </div>
+      <div class="testimonial-card">
+        <img src="https://i.pinimg.com/1200x/b1/48/98/b148980255f6fad58049e64f28f5e8aa.jpg" alt="Customer">
+        <div class="name">Priyanka Sharma</div>
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p>Absolutely loved the silk dress I bought. The stitching and finish are top-notch. Worth every rupee 🌟</p>
+      </div>
+      <div class="testimonial-card">
+        <img src="https://i.pinimg.com/736x/b9/df/17/b9df17513794e4de87e3c1c89f0e9e44.jpg" alt="Customer">
+        <div class="name">Vikram Patil</div>
+        <div class="stars">⭐⭐⭐⭐</div>
+        <p>Great service and fabric quality. My friend complimented me on the dress. Will definitely refer to others.</p>
+      </div>
+    </div>
+   
+  </div>
+</section>
+
+
+
+<!-- =============== FOOTER START ================= -->
+<footer>
+    <div class="footer-content">
+
+        <!-- About Us -->
+        <div class="footer-section">
+            <h3>About Us</h3>
+            <p>
+                Shree Textiles is a trusted name in premium fabrics, exports, and 
+                custom textile solutions. We provide high–quality materials suitable
+                for fashion brands, wholesalers, and garment manufacturers worldwide.
+            </p>
+        </div>
+
+        <!-- Quick Service (Navbar Items) -->
+        <div class="footer-section">
+            <h3>Quick Services</h3>
+            <a href="#">Home</a>
+            <a href="#">Export</a>
+            <a href="#">Stock Lots</a>
+            <a href="#">Invitation</a>
+            <a href="#">Samples</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <!-- Our Services -->
+        <div class="footer-section">
+            <h3>Our Services</h3>
+            <a href="#">Fabric Manufacturing</a>
+            <a href="#">Export Services</a>
+            <a href="#">Wholesale Supply</a>
+            <a href="#">Custom Orders</a>
+            <a href="#">Bulk Stock Lots</a>
+        </div>
+
+        <!-- Contact Us -->
+        <div class="footer-section">
+            <h3>Contact Us</h3>
+
+            <div class="contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Mumbai, Maharashtra, India</span>
+            </div>
+
+            <div class="contact-item">
+                <i class="fas fa-phone"></i>
+                <span>+91 9876543210</span>
+            </div>
+
+            <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <span>info@shreetextiles.com</span>
+            </div>
+
+            <!-- Social Icons -->
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © 2025 Shree Textiles — All Rights Reserved.
+    </div>
+</footer>
+<!-- =============== FOOTER END ================= -->
+ 
+</body>
+<script src="./men.js"></script>
+</html>
