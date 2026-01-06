@@ -82,54 +82,43 @@ nav a:hover {
   color: #fff; 
   transform: translateY(-2px); 
 }
-
-/* MOBILE MENU TOGGLE */
-.menu-toggle {
-  display: none;
-  flex-direction: column;
+#menu-btn {
+  font-size: 28px;
   cursor: pointer;
-  gap: 5px;
-}
-.menu-toggle div {
-  width: 25px;
-  height: 3px;
-  background: #111;
-  border-radius: 3px;
+  display: none;
 }
 
-/* RESPONSIVE */
+/* Desktop */
+.nav-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+/* Mobile */
 @media (max-width: 768px) {
-  nav {
-    position: fixed;
-    top: 0;
-    right: -100%;
-    width: 250px;
-    height: 100vh;
-    background: #fff;
-    flex-direction: column;
-    gap: 0;
-    padding-top: 80px;
-    transition: right 0.3s ease;
-    box-shadow: -2px 0 8px rgba(0,0,0,0.1);
+  #menu-btn {
+    display: block;
   }
 
-  nav.active {
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 70px;
     right: 0;
+    background: white;
+    width: 200px;
+    flex-direction: column;
+    padding: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
   }
 
-  nav a {
-    padding: 15px 20px;
-    border-radius: 0;
-    font-size: 16px;
-    width: 100%;
-  }
-
-  .menu-toggle {
+  .nav-links.show {
     display: flex;
   }
 }
-    
-    
+
+  
     /* ========== CAROUSEL WRAPPER ========== */
     .carousel {
       position: relative;

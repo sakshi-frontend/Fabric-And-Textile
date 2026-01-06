@@ -15,13 +15,12 @@ let interval = setInterval(slideBanner, 5000);
 document.querySelector('.top-banner-slider').addEventListener('mouseenter', () => clearInterval(interval));
 document.querySelector('.top-banner-slider').addEventListener('mouseleave', () => interval = setInterval(slideBanner, 5000));
 
+const menuBtn = document.getElementById("menu-btn");
+  const navLinks = document.getElementById("nav-links");
 
-const menuToggle = document.getElementById('menuToggle');
-const nav = document.querySelector('nav');
-
-menuToggle.addEventListener('click', () => {
-  nav.classList.toggle('active');
-});
+  menuBtn.addEventListener("click", () => {
+    navLinks.classList.toggle("show");
+  });
 
 
 // =========================
