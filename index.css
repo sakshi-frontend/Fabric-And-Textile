@@ -4,20 +4,20 @@
     body {
       margin: 0;
       font-family: 'Poppins', 'Arial', sans-serif;
-      color: #333;
+      color: #E6E1DC;
       -webkit-font-smoothing:antialiased;
       -moz-osx-font-smoothing:grayscale;
-      background: #fff;
+      background-color: #121212;
       line-height: 1.4;
     }
 .top-banner-slider {
   width: 100%;
-  background-color:#764ba2 ;
+   background: linear-gradient(90deg, #2A1F1A, #121212);
   overflow: hidden;
-  border-bottom: 1px solid #ddd;
+  border-bottom: 1px solid #2E2E2E;
   font-size: 16px;
   font-weight: 500;
-  color: #fff;
+    color: #C9A24D;
   position: relative;
 }
 
@@ -41,7 +41,7 @@
 /* HEADER */
 header {
   width: 100%;
-  background: #fff;
+  background-color: #1C1C1C;
   padding: 14px 6%;
   display: flex;
   align-items: center;
@@ -52,15 +52,44 @@ header {
   box-shadow: 0 2px 8px rgba(0,0,0,0.04);
 }
 
-/* LOGO */
-.logo { 
-  font-size: 26px; 
-  font-weight: 700; 
-  color: #111; 
+/* ================= LOGO WRAPPER ================= */
+.logo-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 6px 0;
 }
-.logo span { 
-  color: #8B4513; /* brown-like */ 
+
+/* ================= LOGO IMAGE ================= */
+.logo-wrap img {
+  height: 56px;                 /* Professional standard size */
+  width: auto;
+  object-fit: contain;
+  display: block;
+
+  /* Premium visual polish */
+  filter: drop-shadow(0 2px 6px rgba(0,0,0,0.4));
+  transition: transform 0.3s ease, filter 0.3s ease;
 }
+
+/* ================= HOVER (SUBTLE, REAL) ================= */
+.logo-wrap:hover img {
+  transform: scale(1.04);
+  filter: drop-shadow(0 4px 12px rgba(201,162,77,0.45));
+}
+
+/* ================= STICKY HEADER SUPPORT ================= */
+header.scrolled .logo-wrap img {
+  height: 48px;
+}
+
+/* ================= MOBILE OPTIMIZATION ================= */
+@media (max-width: 600px) {
+  .logo-wrap img {
+    height: 44px;
+  }
+}
+
 
 /* NAVIGATION */
 nav { 
@@ -70,7 +99,7 @@ nav {
   flex-wrap: wrap; 
 }
 nav a { 
-  color: #111; 
+  color: #E6E1DC;
   text-decoration: none; 
   padding: 8px 12px; 
   border-radius: 8px; 
@@ -78,8 +107,7 @@ nav a {
   transition: all 0.18s ease; 
 }
 nav a:hover { 
-  background: #8B4513; 
-  color: #fff; 
+ color: #C9A24D;
   transform: translateY(-2px); 
 }
 #menu-btn {
@@ -190,6 +218,7 @@ nav a:hover {
     /* Caption centered */
     .caption {
       position: relative;
+      
       z-index:4;
       max-width:1100px;
       width:100%;
@@ -344,7 +373,7 @@ nav a:hover {
   /* ===== PRODUCT SECTION ===== */
 .product-section {
   padding: 50px 6%;
-  background: #fefefe;
+   background-color: #1C1C1C;
   
 }
 
@@ -353,7 +382,7 @@ nav a:hover {
   font-size: 32px;
   font-weight: 700;
   margin-bottom: 28px;
-  color: #333;
+ color: #C9A24D;
   text-align: left;
   position: relative;
 }
@@ -380,10 +409,10 @@ nav a:hover {
 
 .product-card {
   flex: 1 1 220px; /* min-width for responsive layout */
-  background: #fff;
+  background: #2A1F1A;
   border-radius: 16px;
   overflow: hidden;
-  box-shadow: 0 8px 18px rgba(0,0,0,0.08);
+  box-shadow: 0 8px 18px #2E2E2E;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
   position: relative;
   display: flex;
@@ -420,7 +449,7 @@ nav a:hover {
   margin: 12px 0 6px;
   font-size: 18px;
   font-weight: 600;
-  color: #111;
+  color: #E6E1DC;
   text-align: center;
 }
 
@@ -523,13 +552,14 @@ nav a:hover {
 .logo-slider-section {
   padding: 60px 20px;
   text-align: center;
-  background: #ffffff;
+   background-color: #121212;
 }
 
 .logo-slider-section h2 {
   font-size: 2rem;
   margin-bottom: 35px;
   font-weight: 700;
+   color: #C9A24D;
 }
 
 .logo-slider {
@@ -564,7 +594,7 @@ nav a:hover {
 /* ===== TESTIMONIALS ===== */
 .clients-section {
   padding: 70px 20px;
-  background: #fafafa;
+   background-color: #1C1C1C;
   text-align: center;
 }
 
@@ -572,6 +602,7 @@ nav a:hover {
   font-size: 2rem;
   margin-bottom: 40px;
   font-weight: 700;
+  color: white;
 }
 
 .testimonial-wrapper {
@@ -590,7 +621,7 @@ nav a:hover {
 .testimonial-card {
   min-width: 300px;
   max-width: 350px;
-  background: #fff;
+   background-color: #2A1F1A;
   padding: 25px;
   border-radius: 15px;
   box-shadow: 0 4px 16px rgba(0,0,0,0.08);
@@ -598,12 +629,12 @@ nav a:hover {
 }
 
 .testimonial-card p {
-  color: #555;
+  color: #dbd6d6;
   line-height: 1.5;
 }
 
 .testimonial-card h4 {
-  color: #B85042;
+  color: #e0dcdb;
   margin-top: 10px;
 }
 
@@ -620,9 +651,9 @@ nav a:hover {
 }
 /* Footer */
 footer {
-    background: linear-gradient(135deg, #e9ecef 0%, #f8f9fa 100%);
-    padding: 50px 2rem 20px;
-    border-top: 3px solid #667eea;
+    background-color: #121212;
+     border-top: 1px solid #2E2E2E;
+     color: #B2ADA8;
 }
 
 /* Layout */
@@ -638,7 +669,7 @@ footer {
 
 /* Headings */
 .footer-section h3 {
-    color: #667eea;
+    color:  #C9A24D;
     margin-bottom: 1.2rem;
     font-size: 1.25rem;
     font-weight: 600;
@@ -647,7 +678,7 @@ footer {
 /* Text + Links */
 .footer-section p,
 .footer-section a {
-    color: #555;
+    color:  #B2ADA8;;
     text-decoration: none;
     display: block;
     margin-bottom: 0.6rem;
@@ -655,7 +686,7 @@ footer {
 }
 
 .footer-section a:hover {
-    color: #667eea;
+    color: #C9A24D;
 }
 
 /* Contact Items */
@@ -704,7 +735,7 @@ footer {
     text-align: center;
     padding-top: 1.5rem;
     border-top: 1px solid #ddd;
-    color: #555;
+    color: #bebbbb;
 }
 
 /* Mobile Fix */
